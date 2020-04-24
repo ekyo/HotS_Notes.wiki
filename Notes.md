@@ -7,8 +7,9 @@ TODO
 
 # Maps
 
-Notes on the format:
+For most map, a 1-4 split is expected and early game rotations are summarized for the 4-man, any deviation from this will be mentioned as the first line below a Map's name.
 
+You can expect this format:
 ## Map Name
 - List of useful things to know about the map itself
 ### Recommended Picks
@@ -71,6 +72,12 @@ Clear Bruiser at 2:00, Capture at 2:45
 ***
 
 ## Braxis Holdout
+* Obj@1:30+2:10
+* Globe@+0:45
+* Siege@1:00+1:30
+* Bruiser@1:00+4:00
+* Boss@5:00+4:10
+
 ### Recommended Picks
 ### Rotations
 
@@ -78,6 +85,12 @@ Clear Bruiser at 2:00, Capture at 2:45
 ***
 
 ## Cursed Hollow
+* Usually played as a 1-3-1 rather than the classic 1-4 with the mid DPS and the healer teaming up on camps
+* Obj@3:00+0:50
+* Siege@1:00+3:00
+* Bruiser@1:00+4:00
+* Boss@5:00+5:00
+
 ### Recommended Picks
 ### Rotations
 
