@@ -37,7 +37,8 @@ do camps as they spawn, trying to capture them after opponents while making sure
 - Immortal always attack side with most Structure Health
 - Capturing bruisers at X:15 or X:45 syncs them to be just behind your own minions giving them more pressure
 - Immortal is a lot stronger while it has a shield
-- A well-timed Bruiser camp needs to be cleared even during objective and it's ideal to still soak while dealing with the vertical split immortals
+- A well-timed Bruiser camp needs to be cleared even during objective
+- try to soak while dealing with the vertical split immortals
 Obj@3:00+1:45
 Siege@1:00+3:00
 Bruiser@1:00+4:00
