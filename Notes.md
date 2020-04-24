@@ -197,11 +197,11 @@ Counter-Rotation: Exchange Bot solo for Top, rotate between Mid and Bot using a 
 * Siege@1:00+2:00
 * Boss@5:00+5:00
 ### Recommended Picks
-* XP Adv: TLV, Abathur _Countered by Globals_
+* XP Adv: TLV, Abathur -- _Countered by Globals_
 * Push Adv: Sylvanas(Merc Queen), Greymane, Raynor, Sgt.Hammer, Chromie, Arthas, Tyrael, Lunara, Gazlowe, Zagara
 * Globals*/Roam: Dehaka, Falstad, Zeratul, Genji, Samuro, Maiev
 * Point Control: Garrosh, Junkrat, E.T.C., Mal'Ganis
-* Guaranteed Channel: Uther(Divine Shield), Tyrael(Sanctification) _use at half channel time, immunity is 3s, channel is 6s_
+* Guaranteed Channel: Uther(Divine Shield), Tyrael(Sanctification) -- _use at half channel time, immunity is 3s, channel is 6s_
 * Dual Soakers: Yrel, Malthael, Illidan, Xul, Maiev
 * Stall/Artillery: Li-Ming, Chromie, Sgt.Hammer, Tassadar, Stukov, Blaze, Zarya
 ### Rotations
