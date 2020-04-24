@@ -34,10 +34,27 @@ Boss@5:00+5:00
 do camps as they spawn, trying to capture them after opponents while making sure the lanes are still being soaked
 
 ## Battlefield of Eternity
+- Immortal always attack side with most Structure Health
+- Capturing bruisers at X:15 or X:45 syncs them to be just behind your own minions giving them more pressure
+- Immortal is a lot stronger while it has a shield
+- A well-timed Bruiser camp needs to be cleared even during objective and it's ideal to still soak while dealing with the vertical split immortals
+Obj@3:00+1:45
+Siege@1:00+3:00
+Bruiser@1:00+4:00
+
 ### First Pick / Ban
 ### Recommended Picks
+
+- PVE Racing: Raynor, Artanis, Lunara, Valla, Greymane
+- Displacement: Garrosh, Junkrat, Maiev, Artanis (put enemies in the Immortal's stuns or push them away while capturing Siege)
+- Any AoE DPS/Waveclear
+- Globals*/Roam+Clear: Dehaka, Falstad, Illidan, Zeratul, Samuro, Maiev
+
 ### Meta Strat
+1-4, Offlaner - Tank+Healer+2xDPS
+
 ### Rotations
+Clear Bruiser at 2:00, Capture at 2:45
 
 ## Blackheart's Bay
 ### First Pick / Ban
