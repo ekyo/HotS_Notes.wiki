@@ -176,7 +176,8 @@ Counter-Rotation: 4-man Push top with Bruisers using the enemy team's likely foc
 - Best to capture bruisers after opponents, watch if they seem to be on their before capping
 - The bruiser camp gives 20 resist around it
 ### Recommended Picks
-Wave Clear: Johanna, Gul'dan, Maiev, Deckard, ...
+- Wave Clear: Johanna, Gul'dan, Deckard, Jaina, Nazeebo, ...
+- Fast Junglers: Maiev, Greymane, ...
 ### Rotations
 Mid, Top, Mid, Split Top + Bruisers@1:00
 Counter-Rotation: Exchange Bot solo for Top, rotate between Mid and Bot using a Medivh's portals or a move speed buff like Lucio/Tyrael
