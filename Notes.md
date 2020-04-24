@@ -24,6 +24,7 @@ Boss@5:00+5:00
 - Self-Sustain with high Kill Potential: Alarak, Garrosh, Thrall, Fenix
 
 ### Meta Strat
+Anything Goes here, a few examples:
 1. Don't even try getting the objective until 20 and lose basically no structure to objective until then
 2. Use globals and stall to get an advantage while denying objective until enemy team screws up or has to split
 3. Win the objective ASAP
