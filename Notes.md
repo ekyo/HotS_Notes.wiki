@@ -24,11 +24,11 @@ Boss@5:00+5:00
 - Self-Sustain with high Kill Potential: Alarak, Garrosh, Thrall, Fenix
 
 ### Meta Strat
-1-Don't even try getting the objective until 20 and lose basically no structure to objective until then
-2-Use globals and stall to get an advantage while denying objective until enemy team screws up or has to split
-3-Win the objective ASAP
-4-Team that captures bosses safely and wins off it
-5-Juice Pirate
+1- Don't even try getting the objective until 20 and lose basically no structure to objective until then
+2- Use globals and stall to get an advantage while denying objective until enemy team screws up or has to split
+3- Win the objective ASAP
+4- Team that captures bosses safely and wins off it
+5- Juice Pirate
 
 ### Rotations
 do camps as they spawn, trying to capture them after opponents while making sure the lanes are still being soaked
