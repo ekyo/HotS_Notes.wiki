@@ -1,7 +1,14 @@
 # Draft Combos
 TODO
 
+
+***
+***
+
 # Maps
+
+***
+
 ## Alterac Pass
 - Siege Camp is one of the main XP sources here, Take it on spawn.
 - Objective takes 30s to capture +10s for each time it was captured before
@@ -34,6 +41,9 @@ Anything Goes here, a few examples:
 ### Rotations
 do camps as they spawn, trying to capture them after opponents while making sure the lanes are still being soaked
 
+
+***
+
 ## Battlefield of Eternity
 - Immortal always attack side with most Structure Health
 - Capturing bruisers at X:15 or X:45 syncs them to be just behind your own minions giving them more pressure
@@ -58,11 +68,17 @@ Bruiser@1:00+4:00
 ### Rotations
 Clear Bruiser at 2:00, Capture at 2:45
 
+
+***
+
 ## Blackheart's Bay
 ### First Pick / Ban
 ### Recommended Picks
 ### Meta Strat
 ### Rotations
+
+
+***
 
 ## Braxis Holdout
 ### First Pick / Ban
@@ -70,11 +86,17 @@ Clear Bruiser at 2:00, Capture at 2:45
 ### Meta Strat
 ### Rotations
 
+
+***
+
 ## Cursed Hollow
 ### First Pick / Ban
 ### Recommended Picks
 ### Meta Strat
 ### Rotations
+
+
+***
 
 ## Dragon Shire
 ### First Pick / Ban
@@ -82,11 +104,17 @@ Clear Bruiser at 2:00, Capture at 2:45
 ### Meta Strat
 ### Rotations
 
+
+***
+
 ## Garden of Terror
 ### First Pick / Ban
 ### Recommended Picks
 ### Meta Strat
 ### Rotations
+
+
+***
 
 ## Hanamura Temple
 ### First Pick / Ban
@@ -94,11 +122,17 @@ Clear Bruiser at 2:00, Capture at 2:45
 ### Meta Strat
 ### Rotations
 
+
+***
+
 ## Haunted Mines
 ### First Pick / Ban
 ### Recommended Picks
 ### Meta Strat
 ### Rotations
+
+
+***
 
 ## Infernal Shrines
 ### First Pick / Ban
@@ -106,11 +140,17 @@ Clear Bruiser at 2:00, Capture at 2:45
 ### Meta Strat
 ### Rotations
 
+
+***
+
 ## Sky Temple
 ### First Pick / Ban
 ### Recommended Picks
 ### Meta Strat
 ### Rotations
+
+
+***
 
 ## Tomb of the Spider Queen
 ### First Pick / Ban
@@ -118,17 +158,26 @@ Clear Bruiser at 2:00, Capture at 2:45
 ### Meta Strat
 ### Rotations
 
+
+***
+
 ## Towers of Doom
 ### First Pick / Ban
 ### Recommended Picks
 ### Meta Strat
 ### Rotations
 
+
+***
+
 ## Volskaya Foundry
 ### First Pick / Ban
 ### Recommended Picks
 ### Meta Strat
 ### Rotations
+
+
+***
 
 ## Warhead Junction
 ### First Pick / Ban
