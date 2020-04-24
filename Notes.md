@@ -85,7 +85,7 @@ Clear Bruiser at 2:00, Capture at 2:45
 ***
 
 ## Cursed Hollow
-* Usually played as a 1-3-1 rather than the classic 1-4 with the mid DPS and the healer teaming up on camps
+* **Usually played as a 1-3-1 rather than the classic 1-4 with the mid DPS and the healer teaming up on camps**
 * Obj@3:00+0:50
 * Siege@1:00+3:00
 * Bruiser@1:00+4:00
@@ -99,8 +99,12 @@ Clear Bruiser at 2:00, Capture at 2:45
 
 ## Dragon Shire
 ### Recommended Picks
+* Supports w/ Clear: Rehgar, Stukov, Auriel, Kharazim
+* Tanks w/ Clear: Johanna, Blaze, Mal'Ganis
+* Ranged w/ Clear: Jaina, Greymane, Junkrat, Maiev, ...
+* Safe Solo Laners: Rexxar, Imperius, Samuro, Artanis, Sonya, Yrel, ...
 ### Rotations
-
+Mid@0:20, Bot@0:25, Mid@0:50, Split Siege@1:00 + Bot@1:00, Mid@1:20, Push Bot with Siege@1:25 for 20s, then someone goes mid@1:45 for soak
 
 ***
 
@@ -126,30 +130,81 @@ Clear Bruiser at 2:00, Capture at 2:45
 ***
 
 ## Infernal Shrines
+- During Shrines, Offlaner dual soaks opposite lanes to the objective
+- Cap Bruisers prior to objective; cap Siege whenever possible
+- Wave Control = Shrine Control
+- Bait hostile punishers over wall; flank with friendly ones 
+- Late-game is dominated by lane control
+- Melee should group up infernal minions for AoE clears
+- First Punisher is weak and if baited behind a wall should not get much, pushing for wells instead of trying to get it can be worth more
+- Punisher Jump starts on a 5s cooldown for the first, next ones are on a 15s cooldown
+* Obj@3:00+1:55
+* Siege@1:00+3:00z
+* Bruiser@1:00+5:00
 ### Recommended Picks
+* AoE for Obj: Gul'dan, Fenix, Sonya, Leoric, Most Mages...
+* Transformation for Obj: Alexstrasza, Tychus, D.Va, Sonya
+* Globals and Fast Roaming: Dehaka, Falstad, Illidan, Zeratul, Samuro, Maiev
+* Double Support: Uther Main Tank+Malfurion, Ana+Deckard, ... paired with an Hypercarry like Valla/Sonya/Kerrigan
+* Kerrigan: Kerrigan (Q build has so much maneuverability on this map)
+* Keep Disabling: Sylvanas, Arthas
+* Anti-Punisher Value: Ragnaros
+* Hard-Push: Greymane, Sylvanas, Azmodan
 ### Rotations
-
+Mid, Bot (intercept enemy rotation if possible, while going back to...), Mid, Split for Siege@1:00 + Bot, Mid, Bot, Split for Bruisers@2:30 + Mid
+Counter-Rotation: Bot, Mid, Bot, Split for Siege@1:00 + Mid (extra careful for invade), Bot, Mid, Split for Bruisers@2:30 + Bot
 
 ***
 
 ## Sky Temple
+- Can be won by trading on objectives, avoiding fights
+* Obj@3:00+2:00
+* Siege@1:00+3:00
+* Bruisers@1:00+4:00
+* Boss@5:00+5:00
 ### Recommended Picks
+* Globals*: **Abathur**, E.T.C.
+* Merc Clear: Sonya, Hanzo, Greymane, Maiev, ...
+* Boss Control: Tyrael, Zeratul, Anubarak, Maiev, Falstad
 ### Rotations
-
+Mid, Bot, Mid, Split for Siege@1:00 (Highest Single Target DPS + either tank or support to anchor the boss bush to watch invades) + Bot
+Counter-Rotation: 4-man Push top with Bruisers using the enemy team's likely focus on bot lane and the map being rather big
 
 ***
 
 ## Tomb of the Spider Queen
+- Best to capture bruisers after opponents, watch if they seem to be on their before capping
+- The bruiser camp gives 20 resist around it
 ### Recommended Picks
+Wave Clear: Johanna, Gul'dan, Maiev, Deckard, ...
 ### Rotations
-
-
+Mid, Top, Mid, Split Top + Bruisers@1:00
+Counter-Rotation: Exchange Bot solo for Top, rotate between Mid and Bot using a Medivh's portals or a move speed buff like Lucio/Tyrael
 ***
 
 ## Towers of Doom
+* **Usually played closer to a 1-1-3 rather than the classic 1-4 with mid hero being a mobile DPS to avoid ganks and join bot to push with the team**
+- Bottom Lane controls Objectives
+- Sappers control Bottom Lane
+- Rotations control Sappers
+- Waveclear controls Rotations
+- Core Health is not a priority; Scaling is 
+- Forts/Keeps give a lot EXP here
+- First and Fifth Objective Swap between (3) Left, Right, Bottom and (3) Left, Right, Center
+* Obj@3:00+1:30
+* Tunnel@12:00 (Forts become Keeps there)
+* Siege@1:00+2:00
+* Boss@5:00+5:00
 ### Recommended Picks
+* XP Adv: TLV, Abathur --Countered by Globals
+* Push Adv: Sylvanas(Merc Queen), Greymane, Raynor, Sgt.Hammer, Chromie, Arthas, Tyrael, Lunara, Gazlowe, Zagara
+* Globals*/Roam: Dehaka, Falstad, Zeratul, Genji, Samuro, Maiev
+* Point Control: Garrosh, Junkrat, E.T.C., Mal'Ganis
+* Guaranteed Channel: Uther(Divine Shield), Tyrael(Sanctification) -- use at half channel time, immunity is 3s, channel is 6s
+* Dual Soakers: Yrel, Malthael, Illidan, Xul, Maiev
+* Stall/Artillery: Li-Ming, Chromie, Sgt.Hammer, Tassadar, Stukov, Blaze, Zarya
 ### Rotations
-
+Mid, Bot (intercept enemy rotation if possible, while going back to...), Mid, Split for Siege@1:00, Escort Siege Bot
 
 ***
 
