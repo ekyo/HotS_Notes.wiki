@@ -14,9 +14,9 @@ TODO
 - Objective takes 30s to capture +10s for each time it was captured before
 - VS Objective Stall, capture siege after opponents and escort to destroy fountain
 - Usually best to split after objective capture to soak/push/defend different lanes
-Obj@3:00+1:45
-Siege@1:00+1:30
-Boss@5:00+5:00
+- Obj@3:00+1:45
+- Siege@1:00+1:30
+- Boss@5:00+5:00
 
 ### First Pick / Ban
 - Abathur
@@ -50,9 +50,9 @@ do camps as they spawn, trying to capture them after opponents while making sure
 - Immortal is a lot stronger while it has a shield
 - A well-timed Bruiser camp needs to be cleared even during objective
 - try to soak while dealing with the vertical split immortals
-Obj@3:00+1:45
-Siege@1:00+3:00
-Bruiser@1:00+4:00
+- Obj@3:00+1:45
+- Siege@1:00+3:00
+- Bruiser@1:00+4:00
 
 ### First Pick / Ban
 ### Recommended Picks
